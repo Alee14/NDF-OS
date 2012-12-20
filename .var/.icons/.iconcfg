@@ -1,0 +1,9 @@
+.var/.icons/FireWolf.nfp
+.var/.icons/nPaintPro.nfp
+.var/.icons/Speeder.nfp
+programs/.system/firewolf.nse
+programs/.system/paintsplash.spl
+programs/games/speeder/speeder
+FireWolf
+nPaintPro
+Speeder

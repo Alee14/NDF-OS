@@ -1,0 +1,210 @@
+kernal.drawnPaintPro()
+tbColor=8
+tbtColor=1
+dBack = "documents/pictures/ComputerCraft.nfp"
+dCol=1
+
+function titleTime()
+term.setBackgroundColor(tbColor)
+term.setTextColor(tbtColor)
+
+term.setCursorPos(43,1)
+print(textutils.formatTime(os.time()).." ")
+
+end
+
+icon1 = kernal.getLine(".var/.icons/.iconcfg", 1)
+icon2 = kernal.getLine(".var/.icons/.iconcfg", 2)
+icon3 = kernal.getLine(".var/.icons/.iconcfg", 3)
+label1 = kernal.getLine(".var/.icons/.iconcfg", 7)
+label2 = kernal.getLine(".var/.icons/.iconcfg", 8)
+label3 = kernal.getLine(".var/.icons/.iconcfg", 9)
+
+
+function drawDesktop()
+
+term.setBackgroundColour(dCol)
+term.clear()
+if fs.exists(dBack) then
+image = paintutils.loadImage(dBack)
+paintutils.drawImage(image,1 ,1)
+else
+image = paintutils.loadImage("documents/pictures/.background")
+paintutils.drawImage(image,1 ,1)
+end	
+	if kernal.getLine(".var/settings", 4)=="Show Icons: True" then
+			image = paintutils.loadImage(icon1)
+			paintutils.drawImage(image,3 ,3)
+			term.setBackgroundColor(1)
+			term.setTextColor(colors.red)
+			term.setCursorPos(2, 7)
+			print("+")
+			term.setTextColor(128)
+			term.setCursorPos(3, 8)
+			print(label1)
+			
+			image = paintutils.loadImage(icon2)
+			paintutils.drawImage(image,3 ,11)
+			term.setBackgroundColor(1)
+			term.setTextColor(colors.red)
+			term.setCursorPos(2, 15)
+			print("+")
+			term.setTextColor(128)
+			term.setCursorPos(3, 16)
+			print(label2)
+			
+			image = paintutils.loadImage(icon3)
+			paintutils.drawImage(image,41 ,3)
+			term.setBackgroundColor(1)
+			term.setTextColor(colors.red)
+			term.setCursorPos(40, 7)
+			print("+")
+			term.setTextColor(128)
+			term.setCursorPos(41, 8)
+			print(label3)
+			--kernal.iconFireWolf(3, 3)
+			--kernal.iconNPaintPro(3, 11)
+			--kernal.iconLuaBasic(41, 3)
+			else
+	end
+
+end
+
+function drawDTP()
+
+drawDesktop()
+term.setBackgroundColor(tbColor)
+term.setTextColor(tbtColor)
+term.setCursorPos(1,1)
+term.clearLine()
+term.setCursorPos(2,1)
+print("[Begin]")
+	if kernal.getLine(".var/settings", 6)=="OSTime: Visible" then
+	titleTime()
+	else
+	end
+end
+
+function programTitle()
+term.setBackgroundColor(tbColor)
+term.setTextColor(tbtColor)
+term.setCursorPos(1,1)
+term.clearLine()
+term.setCursorPos(2,1)
+print("[Begin]")
+term.setCursorPos(10,1)
+print("[Close]")
+	if kernal.getLine(".var/settings", 6)=="OSTime: Visible" then
+	titleTime()
+	else
+	end
+end
+
+
+programTitle()
+new = 0
+existing = 0
+showStart = 0
+
+local oTimer = os.startTimer(1) 
+while true do
+programTitle()
+local event, button, X, Y = os.pullEvent()
+if event=="timer" then
+os.startTimer(1)
+titleTime()
+elseif event=="mouse_click" then
+
+local event, button, X, Y = os.pullEvent("mouse_click")
+	if new==0 and existing==0 and showStart==0 then
+		
+kernal.drawnPaintPro()
+programTitle()
+		if X >=3 and X <=20 and Y >= 7 and Y <= 11 and button==1 then
+		new = 1
+		
+			elseif X>=28 and X<=54 and Y>=7 and Y<=11 and button==1 then
+			existing = 1
+			
+				elseif X >=1 and X <=9 and Y == 1 and button==1 then
+					kernal.drawStartMenu(1, 2)
+					showStart = 1 
+					kernal.drawStartMenu(1, 2)
+						elseif X >=9 and X <=16 and Y==1 and button==1 then
+						return
+						
+						
+			
+		end
+
+	else
+		if new == 1 then
+		existing = 0
+		showStart = 0
+			term.setBackgroundColor(colors.white)
+			term.setTextColor(128)
+			term.setCursorPos(17, 14)
+			print("New File Name:")
+			term.setBackgroundColor(256)
+			term.setCursorPos(10, 15)
+			print("                            ")
+			term.setCursorPos(15, 15)
+			write("")
+			input = read()
+				shell.run("programs/.system/npaintpro.nse", "documents/pictures/"..input)
+				new = 0
+				existing = 0
+				return
+				drawDTP()
+		end
+		
+		if existing == 1 then
+		new = 0
+		showStart = 0
+			term.setBackgroundColor(colors.white)
+			term.setTextColor(128)
+			term.setCursorPos(15, 14)
+			print("Enter File Name:")
+			term.setBackgroundColor(256)
+			term.setCursorPos(10, 15)
+			print("                            ")
+			term.setCursorPos(15, 15)
+			write("")
+			input = read()
+				shell.run("programs/.system/npaintpro.nse", "documents/pictures/"..input)
+				new = 0
+				existing = 0
+				return
+				drawDTP()
+		end
+		
+		
+		if showStart==1 then
+		new = 0
+		existing = 0
+		
+			if X >=3 and X <=15 and Y == 3 and button==1 then showStart=0
+			kernal.drawAbout()
+				elseif X >=3 and X <=15 and Y == 4 and button==1 then showStart=0
+				shell.run("programs/.system/control.nse")
+				return
+					elseif X >=3 and X <=15 and Y == 5 and button==1 then showStart=0
+					shell.run(".var/filemanager")
+					return
+					
+						elseif X >=3 and X <=15 and Y == 6 and button==1 then showStart=0
+						kernal.osReboot()
+						elseif X >=3 and X <=15 and Y == 7 and button==1 then showStart=0
+						kernal.osShutdown()
+							elseif X >=3 and X <=15 and Y == 8 and button==1 then slc=0
+							term.setBackgroundColor(colors.black)
+							term.clear()
+							term.setCursorPos(1,1)
+							return shell.run("shell")
+							elseif X >=0 and X <=60 and Y >= 0 and Y <= 20 and button==1 then showStart=0
+							kernal.drawnPaintPro()
+			end
+		end
+	end
+end
+end

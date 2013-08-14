@@ -1,0 +1,8 @@
+--Feel free to change True/False and Visible/Hidden
+Enable Terminal: False
+Auto Log-in: False
+Show Icons: True
+Icons: 2 --Not yet working
+OSTime: Visible
+Startup Logo: Visible
+New User: True

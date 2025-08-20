@@ -1,0 +1,186 @@
+--Feel free to edit this how ever you like
+--OSTime and Startup Logo need either 'Hidden'
+--or 'Visible'| NOTE: Do not remove these hints!
+Show Icons: True
+Icons: 1
+OSTime: Visible
+Startup Logo: Visible
+Rednet ID 1: 0
+Rednet ID 2: 0
+Rednet ID 3: 0
+Rednet ID 4: 0
+Rednet ID 5: 0
+Rednet ID 6: 0
+Rednet ID 7: 0
+Rednet ID 8: 0
+Rednet ID 9: 0
+Rednet ID 10: 0
+Rednet ID 11: 0
+Rednet ID 12: 0
+Rednet ID 13: 0
+Rednet ID 14: 0
+Rednet ID 15: 0
+Rednet ID 16: 0
+Rednet ID 17: 0
+Rednet ID 18: 0
+Rednet ID 19: 0
+Rednet ID 20: 0
+Rednet ID 21: 0
+Rednet ID 22: 0
+Rednet ID 23: 0
+Rednet ID 24: 0
+Rednet ID 25: 0
+Rednet ID 26: 0
+Rednet ID 27: 0
+Rednet ID 28: 0
+Rednet ID 29: 0
+Rednet ID 30: 0
+Rednet ID 31: 0
+Rednet ID 32: 0
+Rednet ID 33: 0
+Rednet ID 34: 0
+Rednet ID 35: 0
+Rednet ID 36: 0
+Rednet ID 37: 0
+Rednet ID 38: 0
+Rednet ID 39: 0
+Rednet ID 40: 0
+Rednet ID 41: 0
+Rednet ID 42: 0
+Rednet ID 43: 0
+Rednet ID 44: 0
+Rednet ID 45: 0
+Rednet ID 46: 0
+Rednet ID 47: 0
+Rednet ID 48: 0
+Rednet ID 49: 0
+Rednet ID 50: 0
+Rednet ID 51: 0
+Rednet ID 52: 0
+Rednet ID 53: 0
+Rednet ID 54: 0
+Rednet ID 55: 0
+Rednet ID 56: 0
+Rednet ID 57: 0
+Rednet ID 58: 0
+Rednet ID 59: 0
+Rednet ID 60: 0
+Rednet ID 61: 0
+Rednet ID 62: 0
+Rednet ID 63: 0
+Rednet ID 64: 0
+Rednet Side1: None
+Rednet Side2: None
+Rednet Side3: None
+Rednet Side4: None
+Rednet Side5: None
+Rednet Side6: None
+Redstone Side1: None
+Redstone Side2: None
+Redstone Side3: None
+Redstone Side4: None
+Redstone Side5: None
+Redstone Side6: None
+Bundled Cable Side1: None
+Bundled Cable Side2: None
+Bundled Cable Side3: None
+Bundled Cable Side4: None
+Bundled Cable Side5: None
+Bundled Cable Side6: None
+Bundled Cable Side1 Colour1: None
+Bundled Cable Side1 Colour2: None
+Bundled Cable Side1 Colour3: None
+Bundled Cable Side1 Colour4: None
+Bundled Cable Side1 Colour5: None
+Bundled Cable Side1 Colour6: None
+Bundled Cable Side1 Colour7: None
+Bundled Cable Side1 Colour8: None
+Bundled Cable Side1 Colour9: None
+Bundled Cable Side1 Colour10: None
+Bundled Cable Side1 Colour11: None
+Bundled Cable Side1 Colour12: None
+Bundled Cable Side1 Colour13: None
+Bundled Cable Side1 Colour14: None
+Bundled Cable Side1 Colour15: None
+Bundled Cable Side1 Colour16: None
+Bundled Cable Side2 Colour1: None
+Bundled Cable Side2 Colour2: None
+Bundled Cable Side2 Colour3: None
+Bundled Cable Side2 Colour4: None
+Bundled Cable Side2 Colour5: None
+Bundled Cable Side2 Colour6: None
+Bundled Cable Side2 Colour7: None
+Bundled Cable Side2 Colour8: None
+Bundled Cable Side2 Colour9: None
+Bundled Cable Side2 Colour10: None
+Bundled Cable Side2 Colour11: None
+Bundled Cable Side2 Colour12: None
+Bundled Cable Side2 Colour13: None
+Bundled Cable Side2 Colour14: None
+Bundled Cable Side2 Colour15: None
+Bundled Cable Side2 Colour16: None
+Bundled Cable Side3 Colour1: None
+Bundled Cable Side3 Colour2: None
+Bundled Cable Side3 Colour3: None
+Bundled Cable Side3 Colour4: None
+Bundled Cable Side3 Colour5: None
+Bundled Cable Side3 Colour6: None
+Bundled Cable Side3 Colour7: None
+Bundled Cable Side3 Colour8: None
+Bundled Cable Side3 Colour9: None
+Bundled Cable Side3 Colour10: None
+Bundled Cable Side3 Colour11: None
+Bundled Cable Side3 Colour12: None
+Bundled Cable Side3 Colour13: None
+Bundled Cable Side3 Colour14: None
+Bundled Cable Side3 Colour15: None
+Bundled Cable Side3 Colour16: None
+Bundled Cable Side4 Colour1: None
+Bundled Cable Side4 Colour2: None
+Bundled Cable Side4 Colour3: None
+Bundled Cable Side4 Colour4: None
+Bundled Cable Side4 Colour5: None
+Bundled Cable Side4 Colour6: None
+Bundled Cable Side4 Colour7: None
+Bundled Cable Side4 Colour8: None
+Bundled Cable Side4 Colour9: None
+Bundled Cable Side4 Colour10: None
+Bundled Cable Side4 Colour11: None
+Bundled Cable Side4 Colour12: None
+Bundled Cable Side4 Colour13: None
+Bundled Cable Side4 Colour14: None
+Bundled Cable Side4 Colour15: None
+Bundled Cable Side4 Colour16: None
+Bundled Cable Side5 Colour1: None
+Bundled Cable Side5 Colour2: None
+Bundled Cable Side5 Colour3: None
+Bundled Cable Side5 Colour4: None
+Bundled Cable Side5 Colour5: None
+Bundled Cable Side5 Colour6: None
+Bundled Cable Side5 Colour7: None
+Bundled Cable Side5 Colour8: None
+Bundled Cable Side5 Colour9: None
+Bundled Cable Side5 Colour10: None
+Bundled Cable Side5 Colour11: None
+Bundled Cable Side5 Colour12: None
+Bundled Cable Side5 Colour13: None
+Bundled Cable Side5 Colour14: None
+Bundled Cable Side5 Colour15: None
+Bundled Cable Side5 Colour16: None
+Bundled Cable Side6 Colour1: None
+Bundled Cable Side6 Colour2: None
+Bundled Cable Side6 Colour3: None
+Bundled Cable Side6 Colour4: None
+Bundled Cable Side6 Colour5: None
+Bundled Cable Side6 Colour6: None
+Bundled Cable Side6 Colour7: None
+Bundled Cable Side6 Colour8: None
+Bundled Cable Side6 Colour9: None
+Bundled Cable Side6 Colour10: None
+Bundled Cable Side6 Colour11: None
+Bundled Cable Side6 Colour12: None
+Bundled Cable Side6 Colour13: None
+Bundled Cable Side6 Colour14: None
+Bundled Cable Side6 Colour15: None
+Bundled Cable Side6 Colour16: None
+
